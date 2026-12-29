@@ -9,6 +9,7 @@ body {
 }
 
 .app {
-    background-color: #212121;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #111827 0%, #172337 55%, #1e293b 100%);
     display: flex;
 }
