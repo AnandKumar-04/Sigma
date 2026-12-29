@@ -3,6 +3,12 @@
     direction: ltr;
     overflow-y: scroll;
     padding: 8rem;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.chats::-webkit-scrollbar {
+    display: none;
 }
 
 .userDiv {
